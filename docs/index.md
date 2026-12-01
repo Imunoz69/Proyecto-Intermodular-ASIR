@@ -1,9 +1,9 @@
 # Proyecto Intermodular ASIR
 
-**Alumno:** Ignacio Muñoz Carreras
-**Tutora:** María Lidia Amor Pintado
-**Ciclo:** CFGS Administración de Sistemas Informáticos en Red (ASIR)
-**Centro:** IES Ribera del Tajo
+**Alumno:** Ignacio Muñoz Carreras  
+**Tutora:** María Lidia Amor Pintado  
+**Ciclo:** CFGS Administración de Sistemas Informáticos en Red (ASIR)  
+**Centro:** IES Ribera del Tajo  
 
 ## Resumen
 
